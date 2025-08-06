@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartTech Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">SmartTech Hub</div>
+  
+  <!-- Burger icon -->
+  <div class="menu-toggle">☰</div>
+  
+  <ul class="nav-links">
+    <li><a href="#products">Mahsulotlar</a></li>
+    <li><a href="#discounts">Chegirmalar</a></li>
+    <li><a href="#about">Biz haqimizda</a></li>
+    <li><a href="#feedback">Fikrlar</a></li>
+    <li><a href="#contact">Aloqa</a></li>
+    <li><a href="#" id="cart-btn">🛒 <span id="cart-count">0</span></a></li>
+  </ul>
+</nav>
+
+
+<!-- Hero -->
+<section class="hero">
+  <video autoplay muted loop id="hero-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-smartphone-technology-close-up-4389-large.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h1 id="typing-text"></h1>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="container">
+  <h2 data-aos="fade-up">Mahsulotlar</h2>
+  <div id="products-grid" class="products-grid"></div>
+</section>
+
+<!-- Discounts -->
+<section id="discounts" class="container">
+  <h2 data-aos="fade-up">Maxsus Chegirmalar</h2>
+  <div id="discounts-grid" class="products-grid"></div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="container about-section">
+  <h2 data-aos="fade-right">Biz haqimizda</h2>
+  <p data-aos="fade-left">
+    <b>SmartTech Hub</b> — bu zamonaviy texnologiyalar olamiga kirish eshigingiz. Biz mijozlarimizga eng so‘nggi va eng ilg‘or texnika mahsulotlarini taqdim etishga ixtisoslashganmiz. 
+    Bizning do‘konimizda siz smartfonlardan tortib, noutbuklar, aqlli soatlar, dronlar va boshqa ko‘plab qurilmalarni topishingiz mumkin.
+  </p>
+  <p data-aos="fade-left">
+    Bizning asosiy maqsadimiz — mijozlarimizga qulay, tez va ishonchli xarid tajribasini taqdim etish. Har bir mahsulotimiz sifat va ishonchlilik jihatidan sinovdan o‘tgan bo‘lib, sizning kundalik hayotingizni yanada qulay va samarali qilishga yordam beradi.
+  </p>
+  <p data-aos="fade-left">
+    <b>Nega aynan biz?</b><br>
+    ✅ Eng so‘nggi texnologiyalar<br>
+    ✅ 100% original mahsulotlar<br>
+    ✅ Tezkor yetkazib berish<br>
+    ✅ Mijozlarga doimiy qo‘llab-quvvatlash
+  </p>
+  <p data-aos="fade-left">
+    SmartTech Hub — bu shunchaki do‘kon emas, balki texnologiyani sevuvchilar jamiyati. 
+    Biz bilan siz doimo innovatsiyalarning markazida bo‘lasiz. 
+    Texnologiyalar olamidagi eng yangi yangiliklardan xabardor bo‘ling va hayotingizni kelajak sari bir qadam yaqinlashtiring.
+  </p>
+</section>
+
+
+<!-- Feedback -->
+<section id="feedback" class="container feedback-section">
+  <h2 data-aos="fade-up">Mijozlar fikri</h2>
+  <p data-aos="fade-up">"SmartTech Hub’dan xarid qilish juda yoqdi!" – Jasur A.</p>
+  <p data-aos="fade-up">"Mahsulot sifati juda yuqori!" – Akmal S.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container contact-section">
+  <h2 data-aos="fade-up">Aloqa</h2>
+  <form data-aos="fade-up">
+    <input type="text" placeholder="Ismingiz" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Xabar"></textarea>
+    <button type="submit">Yuborish</button>
+  </form>
+</section>
+
+<!-- Cart Modal -->
+<div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <span id="close-cart">&times;</span>
+    <h2>Savatcha</h2>
+    <ul id="cart-items"></ul>
+    <button id="checkout-btn">Buyurtma berish</button>
+  </div>
+</div>
+
+<!-- Product Modal -->
+<div id="product-modal" class="cart-modal">
+  <div class="cart-content">
+    <span id="close-product">&times;</span>
+    <div id="product-details"></div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 SmartTech Hub. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
